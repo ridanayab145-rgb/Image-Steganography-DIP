@@ -12,4 +12,6 @@ This application performs digital image steganography using the **Least Signific
 * **Maintain Aspect Ratio:** Images are displayed without stretching for clear extraction results.
 
 ## Links
-* **LinkedIn Demo:** 
+* **LinkedIn Demo:**
+https://github.com/user-attachments/assets/c92ee069-a102-492a-b45d-f43c473e1a36
+
